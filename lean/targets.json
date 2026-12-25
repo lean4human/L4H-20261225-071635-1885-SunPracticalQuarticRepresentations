@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ff9768c42a990ee6a2fc61793a60864651eb52b59c30e57851c3b167b1769812",
-      "source": {
-        "revision": "8026f231961ef122e6e60de62a3c990c42242a3a",
-        "path": "README.md",
-        "sha256": "8aa292ea3cb2023ed1169cac6650f2ff3080a841d72c57ed4a4db4088afbd724",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A390818, revision nine, line nine, Conjecture two, allowing zero in both practical positions.",
-        "prior_credit": "Zhi-Wei Sun supplied the counts and posed the questions. The positive practical number convention follows gblacher2, and eltociear separated the two conjectures. Smaran Reddy Damugatla reports finite existence checks for both conjectures."
-      },
       "reading": {
         "en": {
           "statement": "Call a positive integer $m$ practical if every integer from $1$ through $m$ is a sum of distinct positive divisors of $m$. Let $D$ consist of $1$ and all odd primes. Let $H=\\{0\\}\\cup\\{t\\in\\mathbb{Z}_{>0}:2t\\text{ is practical}\\}$. For every integer $n\\ge0$, do there exist $u,v\\in H$ and $p,q\\in D$ such that\n$$n=3u^4+v^2+\\frac{(p-1)^2}{2}+\\frac{(q-1)^2}{4}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "允许零与实用数之半的四次幂和三个平方",
           "value": "此问允许两个实用数相关位置分别取零，四次幂的底数也改从这个集合中选取。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is included as an input and as an independent option for each of the first two variables.",
+        "correspondence": {
+          "conclusion": "There are two permissible bases and two allowed prime parameters giving that integer.",
+          "correspondence": "A duplicate-free list of positive divisors with a prescribed sum implements the subset condition for a practical number. The empty list realizes zero. The primality test requires at least two and excludes every divisor other than one and the number itself. One is separately allowed. All allowed prime parameters are odd and at least one. Subtraction is therefore exact and the shifted squares are divisible by four. The two disjunctions explicitly provide the zero choices. A nonzero choice has positive practical double, exactly the condition of being half of an even practical number. The two shifted prime variables occupy the final two positions.",
+          "definitions": "Choose the fourth power base and the first square base independently from zero and halves of positive even practical numbers. Each remaining parameter is one or an odd prime.",
+          "hypotheses": "Every nonnegative integer.",
+          "reviewer": "site-review-ICrYQ_NTpyO3N372wiQszYrs_4Ra_q2lmm61PX2xy6k",
+          "scope": "Zero is included as an input and as an independent option for each of the first two variables.",
+          "source_statement": "Call a positive integer $m$ practical if every integer from $1$ through $m$ is a sum of distinct positive divisors of $m$. Let $D$ consist of $1$ and all odd primes. Let $H=\\{0\\}\\cup\\{t\\in\\mathbb{Z}_{>0}:2t\\text{ is practical}\\}$. For every integer $n\\ge0$, do there exist $u,v\\in H$ and $p,q\\in D$ such that\n$$n=3u^4+v^2+\\frac{(p-1)^2}{2}+\\frac{(q-1)^2}{4}\\,?$$"
+        },
+        "dependencies": "Natural numbers, divisors, lists without duplicates, sums, order and powers.",
+        "domains": "Choose the fourth power base and the first square base independently from zero and halves of positive even practical numbers. Each remaining parameter is one or an odd prime.",
+        "evidence": {
+          "audit_sha256": "43892d667219baaa1edb2c721472ae8a873d14f1b34c4221c988d1157e3ab7ad",
+          "owner_pull_request": 1,
+          "proposal_sha256": "69f167fadfdb744a6289a8ad681b08d6f008df5d6e9739f4d8dbf0a38de84660"
+        },
+        "nonvacuity": "Zero uses two zero bases and two unit prime parameters. One uses zero, one, one and one in the displayed order.",
+        "preparer": "site-publication-8026f231961ef122e6e60de62a3c990c42242a3a",
+        "reviewer": "site-review-ICrYQ_NTpyO3N372wiQszYrs_4Ra_q2lmm61PX2xy6k",
+        "source_sha256": "8aa292ea3cb2023ed1169cac6650f2ff3080a841d72c57ed4a4db4088afbd724",
+        "target_digest": "ff9768c42a990ee6a2fc61793a60864651eb52b59c30e57851c3b167b1769812"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A390818, revision nine, line nine, Conjecture two, allowing zero in both practical positions.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun supplied the counts and posed the questions. The positive practical number convention follows gblacher2, and eltociear separated the two conjectures. Smaran Reddy Damugatla reports finite existence checks for both conjectures.",
+        "revision": "8026f231961ef122e6e60de62a3c990c42242a3a",
+        "sha256": "8aa292ea3cb2023ed1169cac6650f2ff3080a841d72c57ed4a4db4088afbd724"
+      },
+      "state": "ready",
+      "target_digest": "ff9768c42a990ee6a2fc61793a60864651eb52b59c30e57851c3b167b1769812"
     }
   }
 }
