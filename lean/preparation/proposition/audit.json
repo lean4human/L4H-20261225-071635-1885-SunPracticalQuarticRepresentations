@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded. The endpoint and zero conventions were checked separately.",
+      "clause": "primality",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset. The endpoint and zero conventions were checked separately.",
+      "clause": "positive",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero. The endpoint and zero conventions were checked separately.",
+      "clause": "divisors",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Conjecture two ranges over natural numbers including zero, for which both practical-half slots can be zero and both prime slots one. The endpoint and zero conventions were checked separately.",
+      "clause": "domain",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "Conjecture two ranges over natural numbers including zero, for which both practical-half slots can be zero and both prime slots one.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Conjecture two ranges over natural numbers including zero, for which both practical-half slots can be zero and both prime slots one. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The quartic slot in Conjecture two is zero or half a positive even practical number and its fourth power is multiplied by three. The endpoint and zero conventions were checked separately.",
+      "clause": "u",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "The quartic slot in Conjecture two is zero or half a positive even practical number and its fourth power is multiplied by three.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The quartic slot in Conjecture two is zero or half a positive even practical number and its fourth power is multiplied by three. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The square slot in Conjecture two independently allows zero or half a positive even practical number. The endpoint and zero conventions were checked separately.",
+      "clause": "v",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "The square slot in Conjecture two independently allows zero or half a positive even practical number.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The square slot in Conjecture two independently allows zero or half a positive even practical number. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both remaining parameters are chosen independently from one and the odd primes, with separate scaled squares. The endpoint and zero conventions were checked separately.",
+      "clause": "pq",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "Both remaining parameters are chosen independently from one and the odd primes, with separate scaled squares.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Both remaining parameters are chosen independently from one and the odd primes, with separate scaled squares. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors. The endpoint and zero conventions were checked separately.",
+      "clause": "identity",
+      "conclusion": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The witness and identity retain the given meaning.",
+      "definitions": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+      "quantifiers": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "69f167fadfdb744a6289a8ad681b08d6f008df5d6e9739f4d8dbf0a38de84660",
+  "repository": "lean4human/L4H-20261225-071635-1885-SunPracticalQuarticRepresentations",
+  "reviewer_operation": "site-review-ICrYQ_NTpyO3N372wiQszYrs_4Ra_q2lmm61PX2xy6k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second existence conjecture includes zero and independently permits zero in the two practical-half slots. The finite replay includes zero and all inputs through two hundred thousand, while the stated target is unrestricted.",
+  "source_digest": "8aa292ea3cb2023ed1169cac6650f2ff3080a841d72c57ed4a4db4088afbd724",
+  "target_id": "proposition"
+}
